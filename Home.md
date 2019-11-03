@@ -15,4 +15,5 @@ https://pypistats.org/
 
 ## Writing
 
+- [Roads and Bridges](https://www.fordfoundation.org/work/learning/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)
 - blog post from Nadia Eghbal about how to measure project health: https://nadiaeghbal.com/project-health
