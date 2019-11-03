@@ -6,7 +6,7 @@ https://github.com/ContinuumIO/anaconda-package-data
 ## PyPI stats
 https://pypistats.org/
 
-# Per-function telemetry for Python
+## Per-function telemetry for Python
 
 - Repo: https://github.com/Quansight-Labs/python-api-inspect
 - Based on a large dataset on code from GitHub
