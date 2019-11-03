@@ -12,3 +12,7 @@ https://pypistats.org/
 - Based on a large dataset on code from GitHub
 - contains CSV data for core PyData packages
 - has a SQL API to run queries for your own packages
+
+## Writing
+
+- blog post from Nadia Eghbal about how to measure project health: https://nadiaeghbal.com/project-health
