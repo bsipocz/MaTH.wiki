@@ -22,3 +22,4 @@ https://pypistats.org/
 
 - Web analytics (e.g. Cloudflare) for your website and docs
 - [NSF proposal SciPy ecosystem](https://figshare.com/articles/Mid-Scale_Research_Infrastructure_-_The_Scientific_Python_Ecosystem/8009441) may give some ideas, e.g. scraped Matplotlib images from ArXiV - 13% of all papers used that package.
+- Citation count of the whole reverse dependency tree.
