@@ -5,3 +5,10 @@ https://github.com/ContinuumIO/anaconda-package-data
 
 ## PyPI stats
 https://pypistats.org/
+
+# Per-function telemetry for Python
+
+- Repo: https://github.com/Quansight-Labs/python-api-inspect
+- Based on a large dataset on code from GitHub
+- contains CSV data for core PyData packages
+- has a SQL API to run queries for your own packages
